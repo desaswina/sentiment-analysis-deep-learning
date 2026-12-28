@@ -62,7 +62,7 @@ The selected Deep CNN model achieved:
 
 ## Author
 
-[Your Name]
+[Ratu Alit Desaswina]
 
 ## Conclusion
 
